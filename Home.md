@@ -1,0 +1,14 @@
+Welcome to the krn wiki!
+
+**How it works** : 
+
+KRN is a command parser to help you in kernel management from https://kernel.ubuntu.com/
+
+The main call is based on the _$HOME/bin_ declaration in your PATH (Ubuntu default bash skeleton).
+
+The default CPU architecture is _amd64_, but it can be set to a different value in _GetKernel.sh_ script depending on what you need versus what is available on kernel.ubuntu.com
+
+**Installation instructions** : 
+- Download tar.gz file in your home directory
+- Extract : `tar cfz krn*.*.tar.gz`
+- Use the tool via online help : `krn`
