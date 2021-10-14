@@ -2,7 +2,9 @@ Welcome to the krn wiki!
 
 **How it works** : 
 
-KRN is a command parser to help you in kernel management from https://kernel.ubuntu.com/
+KRN is a command parser to help you in kernel management from : 
+* packages available from https://kernel.ubuntu.com/~kernel-ppa/mainline/
+* kernel sources available from https://kernel.org/
 
 The main call is based on the _$HOME/bin_ declaration in your PATH (Ubuntu default bash skeleton).
 
