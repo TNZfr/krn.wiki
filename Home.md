@@ -3,10 +3,12 @@ Welcome to the krn wiki!
 **How it works** : 
 
 KRN is a command parser to help you in kernel management from : 
-* packages available from https://kernel.ubuntu.com/~kernel-ppa/mainline/
-* kernel sources available from https://kernel.org/
+* Packages available from https://kernel.ubuntu.com/~kernel-ppa/mainline/
+* Kernel sources available from https://kernel.org/
 
-The main call is based on the _$HOME/bin_ declaration in your PATH (Ubuntu default bash skeleton).
+The main call is based on the _$HOME/bin_ declaration in your PATH : 
+* On Ubuntu, it's the default bash skeleton
+* On Debian, you must add `[ -d $HOME/bin ] && export PATH=$HOME/bin:$PATH` in `$HOME/.profile` file
 
 The default CPU architecture is _amd64_, but it can be set to a different value in _GetKernel.sh_ script depending on what you need versus what is available on kernel.ubuntu.com
 
