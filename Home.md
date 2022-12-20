@@ -16,3 +16,10 @@ The default CPU architecture is _amd64_, but it can be set to a different value 
 - Download tar.gz file in your home directory
 - Extract : `tar cfz krn*.*.tar.gz`
 - Use the tool via online help : `krn`
+
+**For cloners** :
+
+You must manually create a symbolic link to use the tool.
+
+The command to be personnalized :
+ln -s _ClonedKrnDirectory_/Main.sh _DirectoryInThePath_/krn
