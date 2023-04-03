@@ -10,7 +10,6 @@ The main call is based on the _$HOME/bin_ declaration in your PATH :
 * On Ubuntu, it's the default bash skeleton
 * On Debian and Redhat, you must add `[ -d $HOME/bin ] && export PATH=$HOME/bin:$PATH` in `$HOME/.profile`
 
-The default CPU architecture is _amd64_, but it can be set to a different value in _GetKernel.sh_ script depending on what you need versus what is available on kernel.ubuntu.com
 
 **Installation instructions** : 
 - Download tar.gz file in your home directory
