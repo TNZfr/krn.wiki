@@ -14,7 +14,8 @@ The main call is based on the _$HOME/bin_ declaration in your PATH :
 **Installation instructions** : 
 - Download tar.gz file in your home directory
 - Extract : `tar cfz krn*.*.tar.gz`
-- Use the tool via online help : `krn`
+- Configure, it's mandatory : `krn Configure`
+- Use the tool via online help : `krn help`
 
 **For cloners** :
 
