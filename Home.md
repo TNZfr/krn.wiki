@@ -27,7 +27,7 @@ ln -s _ClonedKrnDirectory_/Main.sh _DirectoryInThePath_/krn
 **Once installed**
 
 The first step is configuration: `krn configure`
-This step installs au prerequisite tools and bash completion. 
+This step installs all prerequisite tools and bash completion. 
 
 If you are trying KRN on a non amd64 architecture, you have to recompile binary tools included : 
 
