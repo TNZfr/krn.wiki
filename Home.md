@@ -11,7 +11,7 @@ The main call is based on the _$HOME/bin_ declaration in your PATH :
 * On Debian and Redhat, you must add `[ -d $HOME/bin ] && export PATH=$HOME/bin:$PATH` in `$HOME/.profile`
 
 
-**Installation instructions** : 
+**Installation instructions**
 - Download tar.gz file in your home directory
 - Extract : `tar cfz krn*.*.tar.gz`
 - Configure, it's mandatory : `krn Configure`
@@ -23,8 +23,6 @@ You must manually create a symbolic link to use the tool.
 
 The command to be personnalized :
 ln -s _ClonedKrnDirectory_/Main.sh _DirectoryInThePath_/krn
-
-
 
 **Once installed**
 
