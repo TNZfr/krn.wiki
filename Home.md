@@ -24,6 +24,7 @@ You must manually create a symbolic link to use the tool.
 The command to be personnalized :
 ln -s _ClonedKrnDirectory_/Main.sh _DirectoryInThePath_/krn
 
+
 **Once installed**
 
 The first step is configuration: `krn configure`
@@ -31,5 +32,6 @@ This step installs au prerequisite tools and bash completion.
 
 If you are trying KRN on a non amd64 architecture, you have to recompile binary tools included : 
 
-```cd $(krn _getvar KRN_EXE)/src```
-```make all```
+`cd $(krn _getvar KRN_EXE)/src`
+
+`make all`
