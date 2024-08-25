@@ -17,12 +17,13 @@ The main call is based on the _$HOME/bin_ declaration in your PATH :
 - Configure, it's mandatory : `krn Configure`
 - Use the tool via online help : `krn help`
 
-**For cloners** :
+**For cloners**
 
 You must manually create a symbolic link to use the tool.
 
 The command to be personnalized :
 ln -s _ClonedKrnDirectory_/Main.sh _DirectoryInThePath_/krn
+
 
 
 **Once installed**
